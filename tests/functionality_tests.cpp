@@ -13,7 +13,7 @@
 
 using namespace std;
 
-TEST_CASE("LeftistHeap basic operations") {
+TEST_CASE("Leftist Heap basic operations") {
     LeftistHeap h;
     REQUIRE(h.is_empty());
     h.insert(5, 50);
@@ -33,7 +33,7 @@ TEST_CASE("LeftistHeap basic operations") {
     REQUIRE(h.is_empty());
 }
 
-TEST_CASE("LeftistHeap ordering") {
+TEST_CASE("Leftist Heap ordering") {
     LeftistHeap h;
     vector<int> keys = {10, 4, 7, 1, 3, 9, 2};
     for (int k : keys) h.insert(k, k);
@@ -46,7 +46,7 @@ TEST_CASE("LeftistHeap ordering") {
     REQUIRE(h.is_empty());
 }
 
-TEST_CASE("ConcurrentHeap multi-thread basic") {
+TEST_CASE("Concurrent Heap multithread basic") {
     ShardedConcurrentHeap sh(4);
     const int N = 10000;
 

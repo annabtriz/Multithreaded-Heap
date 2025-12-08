@@ -11,7 +11,7 @@
 using namespace std;
 
 int main() {
-    const int NUM_THREADS = 2; // I reduced the number of threadsfor cleaner output, it was giving me a very big output!
+    const int NUM_THREADS = 2; //I reduced the number of threadsfor cleaner output, it was giving me a very big output!
     const int OPS_PER_THREAD = 20;
     ShardedConcurrentHeap simHeap(8);
 

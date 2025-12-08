@@ -1,5 +1,3 @@
-//My strategy was to make a simple sharded concurrent heap where each shard is a leftist heap protected by one mutex.
-
 #include "concurrentHeap.hpp"
 #include <limits>
 #include <algorithm>
